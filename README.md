@@ -57,6 +57,6 @@ Camera angle, zoom, FPS cap and music-light intensity are also available in Live
 - Photos by Zetong Li and Dids from Pexels
 - [three.js](https://threejs.org), [Color Thief](https://lokeshdhakar.com/projects/color-thief/)
 
-The code is MIT licensed, see [`license.txt`](license.txt). Third-party assets keep their own licences, which are listed there.
+The code is MIT licensed, see [`LICENSE`](LICENSE). Third-party assets keep their own licences, which are listed there.
 
 This is an independent fan modification, not an official release.
