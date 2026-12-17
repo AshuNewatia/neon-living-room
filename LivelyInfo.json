@@ -1,0 +1,17 @@
+{
+  "AppVersion": "2.0.6.0",
+  "Title": "NEON LIVING ROOM",
+  "Thumbnail": "5hhxt0u4.jpg",
+  "Preview": "2mlhvoxr.gif",
+  "Desc": "Isometric 3D living room with an album-colour adaptive HUD, mirrored spectrum, now-playing card, dust motes and parallax.",
+  "Author": "Original room by rocksdanister; HUD redesign by AshuNewatia",
+  "License": "MIT",
+  "Contact": "https://github.com/rocksdanister/audio-visualizer-wallpaper",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "--system-nowplaying --audio",
+  "IsAbsolutePath": false,
+  "Id": null,
+  "Tags": null,
+  "Version": 2
+}
