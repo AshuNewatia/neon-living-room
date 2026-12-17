@@ -1,7 +1,7 @@
 MIT License
 
-Copyright (c) 2026 AshuNewatia (HUD redesign, audio visualizer, media controls and other modifications)
-Copyright (c) 2023 Rocksdanister (original wallpaper)
+Copyright (c) 2026 AshuNewatia
+Copyright (c) 2023 Rocksdanister
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -20,29 +20,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-======================================================================
-Original project (MIT):
-https://github.com/rocksdanister/audio-visualizer-wallpaper
-
-Third-party assets. These are NOT covered by the MIT licence above and
-keep their own licences:
-
-- Low Poly Isometric - Room (3D model, models/Room.glb), licensed under the
-  CGTrader royalty-free licence:
-  https://www.cgtrader.com/pages/terms-and-conditions#royalty-free-license
-  https://www.cgtrader.com/free-3d-models/interior/living-room/low-poly-isometric-room-6c2ecf9b-8b74-42d5-a890-1b131ab8c4cb
-
-- Photo by Zetong Li from Pexels (photos/jellyfish.jpg):
-  https://www.pexels.com/photo/orange-jellyfish-wallpaper-1784578/
-
-- Photo by Dids from Pexels (photos/painting.jpg):
-  https://www.pexels.com/photo/close-up-photo-of-painting-3753025/
-
-- three.js and its add-ons (js/threejs), MIT, (c) three.js authors.
-- Color Thief (js/color-thief.umd.js), MIT, Lokesh Dhakar.
-- DS-Digital font (fonts/DS-DIGIB.TTF), see fonts/DIGITAL.TXT for its terms.
-
-Modifications: the HUD, visualizer, themes and media controls were added or
-rewritten by AshuNewatia. The original room model, media surfaces and runtime
-are retained from the upstream project.
